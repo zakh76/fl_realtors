@@ -21,6 +21,14 @@
   header.top .kicker{font-size:11px;font-weight:800;letter-spacing:1.4px;color:var(--green-d);text-transform:uppercase;margin-bottom:3px}
   header.top h1{margin:0;font-size:22px;font-weight:800;color:var(--navy);letter-spacing:-.2px}
   header.top p{margin:5px 0 0;color:var(--muted);font-size:13px;max-width:620px}
+  header.top .formcta{margin-left:auto;flex:none;align-self:center}
+  .formbtn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;
+    text-decoration:none;font-weight:800;font-size:14px;padding:12px 20px;border-radius:10px;
+    box-shadow:0 2px 8px rgba(118,188,67,.35);transition:background .15s,transform .05s;white-space:nowrap}
+  .formbtn:hover{background:var(--green-d)}
+  .formbtn:active{transform:translateY(1px)}
+  .formbtn .sub{display:block;font-weight:600;font-size:11px;opacity:.92;margin-top:1px}
+  @media(max-width:680px){header.top .formcta{margin-left:0;width:100%}.formbtn{width:100%;justify-content:center}}
   .accentbar{height:5px;background:linear-gradient(90deg,var(--green) 0%,var(--green) 45%,var(--blue) 55%,var(--blue) 100%)}
   .wrap{max-width:1040px;margin:0 auto;padding:0 18px 70px}
   .toolbar{position:sticky;top:0;z-index:20;background:var(--bg);padding:16px 0 8px;
@@ -88,6 +96,12 @@
     <div class="kicker">Judge Review Packet</div>
     <h1>2026 Annual Awards</h1>
     <p><b>Your categories:</b> Commercial Realtor® Achievement. Click a nominee to expand the full application and view their recommendation letter.</p>
+  </div>
+  <div class="formcta">
+    <a class="formbtn" href="https://form.asana.com/?k=UakZfpNrch6C7FMlWGTtcw&d=45660264291813" target="_blank" rel="noopener">
+      📝 Click here for the judging form
+      <span class="sub">Opens your scoring form in a new tab</span>
+    </a>
   </div>
 </header>
 <div class="accentbar"></div>
